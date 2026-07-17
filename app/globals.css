@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  @apply bg-white font-body text-slate-900 antialiased transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100;
+  overflow-x: hidden;
+}
+
+::selection {
+  @apply bg-brand-blue text-white;
+}
+
+.premium-shell {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+}
+
+.glass {
+  @apply border border-white/50 bg-white/75 shadow-premium backdrop-blur-2xl dark:border-white/10 dark:bg-slate-900/70;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-brand-blue via-brand-violet to-brand-cyan bg-clip-text text-transparent;
+}
+
+.animated-link {
+  @apply relative after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:rounded-full after:bg-brand-blue after:transition-all after:duration-300 hover:after:w-full;
+}
+
+.focus-ring {
+  @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan;
+}
